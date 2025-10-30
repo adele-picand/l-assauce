@@ -1,0 +1,31 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Merriweather:opsz,wdth,wght@18..144,87..112,300..900&display=swap");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+@import url("components/list-inline.css");
+
+
+body {
+	font-family: 'Lato', serif;
+	font-size: 18px;
+	margin:0px;
+	background-color: rgb(240,240,240);
+}
+
+h1, h2, h3 {
+	font-family: 'Merriweather', serif;
+	font-weight: bold;
+	color: #940300;
+}
+
+a {
+	text-decoration: none;
+
+}
+
+p {
+	color: #04151F;
+}
